@@ -1,0 +1,12 @@
+# Build artifacts
+/dukou
+/dukou.exe
+*.exe
+*.test
+
+# Runtime data & master key
+/data/
+
+# Frontend dependencies & build output
+/web/node_modules/
+/internal/admin/dist/
